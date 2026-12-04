@@ -987,6 +987,7 @@
 1790691681s 1 https://api.dandiarchive.org/api/assets/83ff0318-6282-46c1-8020-d65e2341f780/download/
 1790691727s 1 https://api.dandiarchive.org/api/assets/840f4ba5-8ffc-4933-8abd-0ff02242dbf0/download/
 1788905892s 1 https://api.dandiarchive.org/api/assets/8424f7eb-757f-4302-bee0-08e969fe02ea/download/
+1796358807s 1 https://api.dandiarchive.org/api/assets/84278fce-9ddd-4c5b-afc9-219e588124f6/download/
 1789609486s 1 https://api.dandiarchive.org/api/assets/84411c57-c8bc-470f-aa9b-63ad92b60b2f/download/
 1788906828s 1 https://api.dandiarchive.org/api/assets/845dab42-71f5-4f4c-b07e-d4ad23310834/download/
 1789609337s 1 https://api.dandiarchive.org/api/assets/847b1e68-c6f7-4394-b911-db11c34be6cd/download/
@@ -1809,5 +1810,9 @@
 1788903273s 1 https://api.dandiarchive.org/api/assets/feced899-8dc7-425e-91f3-6246dbda41aa/download/
 1789609532s 1 https://api.dandiarchive.org/api/assets/ff194b51-dbcf-453d-93c6-1963766f1824/download/
 1788904916s 1 https://api.dandiarchive.org/api/assets/fff94064-4802-4bc2-9714-3e2643feb5b3/download/
-1796358807s 1 https://dandiarchive.s3.amazonaws.com/blobs/a49/9b6/a499b6bb-7579-4e5b-b69b-f17f1e22c46f?versionId=2wUa2Oy8JDZjkVI.aNNOK2CoCcLfjGQp
-1796358807s 1 https://api.dandiarchive.org/api/assets/84278fce-9ddd-4c5b-afc9-219e588124f6/download/
+1796359598s 1 https://dandiarchive.s3.amazonaws.com/blobs/a49/9b6/a499b6bb-7579-4e5b-b69b-f17f1e22c46f?versionId=2wUa2Oy8JDZjkVI.aNNOK2CoCcLfjGQp
+1796359598s 1 https://dandiarchive.s3.amazonaws.com/blobs/a49/9b6/a499b6bb-7579-4e5b-b69b-f17f1e22c46f?versionId=2wUa2Oy8JDZjkVI.aNNOK2CoCcLfjGQp
+1796359601s 1 https://api.dandiarchive.org/api/assets/8776011a-7311-401a-b380-be853d4d67c4/download/
+1796359602s 1 https://dandiarchive.s3.amazonaws.com/blobs/a49/9b6/a499b6bb-7579-4e5b-b69b-f17f1e22c46f?versionId=2wUa2Oy8JDZjkVI.aNNOK2CoCcLfjGQp
+1796359603s 1 https://api.dandiarchive.org/api/assets/ea06ce75-dda1-479a-8e7d-99b7793da776/download/
+1796359603s 1 https://api.dandiarchive.org/api/assets/7762c0e4-550a-4f7c-814f-8ecf2349ebf0/download/
